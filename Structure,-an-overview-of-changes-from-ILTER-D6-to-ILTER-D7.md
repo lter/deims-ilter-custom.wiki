@@ -4,7 +4,9 @@ While most structural tenets of ILTER remain the same, a few things have changed
 
 First, we did away with all the test structures, all content types and vocabularies that were used for experimental purposes.
 
-## Custom Content types (**CCT**): Most stay the same, but there is some consolidation, and some splits.
+## Custom Content types (**CCT**)
+
+Most stay the same, but there is some consolidation, and some splits.
 
 **Book ** module (and content type) is disabled.
 **Committee Members** dissapears, specialized fields are grouped in the **Person **CCT
