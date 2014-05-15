@@ -1,4 +1,4 @@
-# changes worth mentioning
+# Changes worth mentioning
 
 While most structural tenets of ILTER remain the same, a few things have changed.
 
