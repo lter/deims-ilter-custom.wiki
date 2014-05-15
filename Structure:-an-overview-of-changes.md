@@ -26,17 +26,17 @@ Most stay the same, but there is some consolidation, and some splits.
 Many are deprecated, others migrated.
 Here is a correspondence:
 
- vid => Deims D6 name        => Deims D7
- 1  => EnvEurope_datapolicy => EnvEurope Datapolicy
- 2  => ILTER Discipline     => ILTER Discipline
- 3  => EnvThesOLD           => EnvThesOLD
- 6  => Protection Programs 
- 5  => Networks             => Networks        
- 7  => Forums               => Forum 
- 12  => EUNIS Habitats     
- 11  => EnvThes3            =>LTER Controlled Vocabulary`
- 10  => EnvTHES 
- 13  => INSPIRE Spatial Data and EUNIS Habitats
+*  vid => Deims D6 name        => Deims D7
+*  1  => EnvEurope_datapolicy => EnvEurope Datapolicy
+*  2  => ILTER Discipline     => ILTER Discipline
+*  3  => EnvThesOLD           => EnvThesOLD
+*  6  => Protection Programs 
+*  5  => Networks             => Networks        
+*  7  => Forums               => Forum 
+*  12  => EUNIS Habitats     
+*  11  => EnvThes3            =>LTER Controlled Vocabulary`
+*  10  => EnvTHES 
+*  13  => INSPIRE Spatial Data and EUNIS Habitats
 
 
 ### New DEIMS vocabularies unused.
