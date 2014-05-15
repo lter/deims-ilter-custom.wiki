@@ -8,7 +8,7 @@ First, we did away with all the test structures, all content types and vocabular
 
 Most stay the same, but there is some consolidation, and some splits.
 
-* **Book ** module (and content type) is disabled.
+* **Book** module (and content type) is disabled.
 * **Committee Members** dissapears, specialized fields are grouped in the **Person **CCT
 * **Dataset Metadata** ILTER used a variant of the DEIMS Data Set. In D7, this becomes the **Data Set**.
 * **Data Source** former **data file structure** is preserved and will recover a role for the resource.
