@@ -40,11 +40,10 @@ Here is a correspondence:
 
 
 ### New DEIMS vocabularies unused.
-* Core Areas
-* Section
-* Station Keywords
-* Tags
-
+* Core Areas : Usually this is the host for the US LTER five Core Areas (research)
+* Section : We usually leverage terms here to structure the site (through views/queries)
+* Station Keywords : This is sometimes used for site-specific- terms
+* Tags : This comes with Drupal, most DEIMS sites do not use it.
 
 ##Entities
 Multigroups (see in Dataset metadata and Field Collections may have become simple fields or Entities.
