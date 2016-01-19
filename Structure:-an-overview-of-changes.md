@@ -40,10 +40,10 @@ Here is a correspondence:
 
 
 ### New DEIMS vocabularies unused.
-Core Areas
-Section
-Station Keywords
-Tags
+* Core Areas
+* Section
+* Station Keywords
+* Tags
 
 
 ##Entities
